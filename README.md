@@ -1,4 +1,4 @@
 # redondo-canyon-map
 Web map for divers of the Redondo Submarine Canyon.  Exported from QGIS
 
-Need help making the background gradient functional.
+Background gradient works.  Need help with a proper measurement tool and to improve map centering, zoom, and labeling
