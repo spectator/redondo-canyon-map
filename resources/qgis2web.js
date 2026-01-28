@@ -4,7 +4,7 @@ var map = new ol.Map({
     renderer: 'canvas',
     layers: layersList,
     view: new ol.View({
-         maxZoom: 28, minZoom: 1, projection: new ol.proj.Projection({
+         maxZoom: 28, minZoom: -1, projection: new ol.proj.Projection({
             code: 'EPSG:4326',
             //extent: [367029.031250, 3738772.500000, 372315.093750, 3747554.000000],
             units: 'degrees'})
